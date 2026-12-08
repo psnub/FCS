@@ -1,0 +1,20 @@
+Practical 13
+============
+Title: To analyze computer system performance by monitoring CPU utilization, memory usage, disk activity, and running processes using Linux system monitoring commands such as top, htop, vmstat, iostat, and free.
+
+Student Name: Pradyun Singh
+Roll No: 2610990863
+Subject: Fundamentals of Computer Science (26CSE0107)
+
+Aim / Objective:
+To evaluate Linux system performance by monitoring live CPU utilization, memory consumption, swap usage, disk I/O throughput, and running processes using top, htop, vmstat, iostat, and free.
+
+Commands Covered:
+- top      : Live CPU utilization, memory usage, and running process table
+- htop     : Interactive color-coded CPU/memory bars and process manager
+- vmstat 2 : Virtual memory paging, runnable processes, and CPU idle statistics
+- iostat   : CPU and block device disk I/O throughput (tps, kB_read/s, kB_wrtn/s)
+- free -h  : Human-readable physical RAM, buffers/cache, and swap usage
+
+Result:
+Linux system performance across CPU, memory, swap, disk I/O, and active processes was successfully monitored and analyzed.

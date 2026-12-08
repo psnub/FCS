@@ -1,0 +1,19 @@
+Practical 8
+===========
+Title: To learn and execute basic Linux command-line operations for file management, directory navigation, file viewing, and obtaining command help through the terminal.
+
+Student Name: Pradyun Singh
+Roll No: 2610990863
+Subject: Fundamentals of Computer Science (26CSE0107)
+
+Aim / Objective:
+To practice Linux Command-Line Interface (CLI) workflows for filesystem navigation, structured directory/file creation, file copying/moving/renaming, file viewing (cat, less, head, tail), terminal help systems (whatis, --help, man), and safe interactive cleanup.
+
+Commands Covered:
+- Navigation : pwd, ls (-l, -la, -R), cd
+- Management : mkdir -p, touch, cp, mv, rm -i, rmdir
+- Viewing    : cat -n, less, head -n, tail -n
+- Help       : whatis, --help, man, man -k
+
+Result:
+All Linux CLI file management, navigation, file viewing, and help lookup operations were executed and verified in the terminal.

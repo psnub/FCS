@@ -1,0 +1,18 @@
+Practical 9
+===========
+Title: To create and manage a GitHub repository and synchronize local and remote repositories using basic Git commands.
+
+Student Name: Pradyun Singh
+Roll No: 2610990863
+Subject: Fundamentals of Computer Science (26CSE0107)
+
+Aim / Objective:
+To gain hands-on proficiency in remote version control using Git and GitHub, including creating a remote repository, linking local and remote repositories, pushing commits, cloning into a secondary workspace, and pulling remote updates.
+
+Commands Covered:
+- git init, git branch -M main
+- git remote add origin <url>, git remote -v
+- git push -u origin main, git clone <url> <dir>, git fetch, git pull origin main
+
+Result:
+A local repository was linked to GitHub, commits were pushed and cloned into a secondary workspace, and updates were synchronized cleanly using git pull.

@@ -1,0 +1,19 @@
+Practical 3
+===========
+Title: Execute Directory-oriented commands: cd, pwd, mkdir, rmdir and their options
+
+Student Name: Pradyun Singh
+Roll No: 2610990863
+Subject: Fundamentals of Computer Science (26CSE0107)
+
+Aim / Objective:
+To develop core competencies in navigating and managing the Linux filesystem hierarchy using directory-specific utilities (pwd, cd, mkdir, rmdir), including logical vs. physical path resolution for symbolic links, permission modes, and recursive directory creation/removal.
+
+Commands & Options Covered:
+- pwd   : -L (logical path), -P (physical path resolving symlinks)
+- cd    : ~, .., -, /, -P
+- mkdir : -p (--parents), -m (--mode), -v (--verbose)
+- rmdir : -p (--parents), -v (--verbose), --ignore-fail-on-non-empty
+
+Result:
+Nested directory hierarchies, custom permission modes, symbolic link path resolutions, and safe empty directory removals were successfully executed.

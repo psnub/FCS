@@ -1,0 +1,19 @@
+Practical 4
+===========
+Title: Execute the basic and user status commands like: su, sudo, man, help, history, who, whoami, id, uname, uptime, free, tty, cal, date, hostname, reboot, clear and their options
+
+Student Name: Pradyun Singh
+Roll No: 2610990863
+Subject: Fundamentals of Computer Science (26CSE0107)
+
+Aim / Objective:
+To introduce Linux system administration, user session auditing, privilege escalation, system health telemetry, built-in documentation lookup, and terminal control commands.
+
+Commands Covered:
+- User & Session      : whoami, id (-u, -g, -G, -n), who (-H, -b, -a), tty (-s)
+- Privilege Escalation: su (-, -c), sudo (-u, -i, -l, -v, -k)
+- System Telemetry    : uname (-a, -s, -r, -m), uptime (-p, -s), free (-h, -m, -g), hostname (-i, -I, -f), date, cal
+- Help & Control      : man (-k, -f), help (-d, -m), history, clear (-x), reboot
+
+Result:
+All user identity, privilege inspection, system telemetry, calendar/date, help, and terminal management commands were executed successfully.

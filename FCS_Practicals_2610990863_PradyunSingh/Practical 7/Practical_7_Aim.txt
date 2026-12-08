@@ -1,0 +1,17 @@
+Practical 7
+===========
+Title: To understand the basic concepts of version control and perform fundamental Git operations such as repository creation, staging, committing, and viewing commit history.
+
+Student Name: Pradyun Singh
+Roll No: 2610990863
+Subject: Fundamentals of Computer Science (26CSE0107)
+
+Aim / Objective:
+To introduce Distributed Version Control Systems (DVCS) using Git, providing hands-on experience in configuring Git, initializing repositories, staging and committing files, reviewing diffs, and inspecting commit history.
+
+Commands Covered:
+- git config --global user.name / user.email / init.defaultBranch
+- git init, git status, git add, git commit, git diff, git log (--oneline, --stat)
+
+Result:
+A local Git repository was initialized, files were staged and committed across multiple revisions, differences were inspected using git diff, and commit history was verified using git log.

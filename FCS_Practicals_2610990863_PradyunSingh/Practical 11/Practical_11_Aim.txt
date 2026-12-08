@@ -1,0 +1,18 @@
+Practical 11
+============
+Title: To create and configure a cloud-based virtual machine and perform basic Linux operations on the virtual machine.
+
+Student Name: Pradyun Singh
+Roll No: 2610990863
+Subject: Fundamentals of Computer Science (26CSE0107)
+
+Aim / Objective:
+To create, configure, and access an Ubuntu Linux virtual machine ('cloud-lab-vm') on Google Cloud Compute Engine via SSH and perform essential Linux shell, memory, disk, and kernel inspection operations.
+
+Commands Executed on Cloud VM:
+- pwd, ls, mkdir cloudlab, cd cloudlab
+- echo "Cloud Computing Lab" > test.txt, cat test.txt
+- whoami, free -h, df -h, uname -a
+
+Result:
+A cloud-based Ubuntu Linux virtual machine was provisioned on Google Cloud Compute Engine and all basic Linux file, user, memory, disk, and kernel commands were verified.

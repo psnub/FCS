@@ -1,0 +1,19 @@
+Practical 6
+===========
+Title: Implement Linux memory management commands: Overview, free, vmstat, Memory Allocation System Calls (malloc, sbrk). Analyze how memory is allocated and utilized by running processes.
+
+Student Name: Pradyun Singh
+Roll No: 2610990863
+Subject: Fundamentals of Computer Science (26CSE0107)
+
+Aim / Objective:
+To understand Linux virtual memory management, system-wide memory telemetry (free, vmstat), user-space allocation (malloc), low-level system calls (brk, sbrk, mmap), demand paging, and process address space inspection (/proc/<PID>/maps, pmap).
+
+Files Included:
+- sbrk_demo.c        : Tracks heap program break expansion and contraction using sbrk().
+- malloc_threshold.c : Demonstrates glibc malloc threshold (heap/brk vs. anonymous mmap).
+- demand_paging.c    : Demonstrates lazy virtual memory allocation vs. physical RAM (RSS) touch.
+- Practical_6.sh     : Runs free, vmstat, and compiles/executes the memory programs.
+
+Result:
+Linux memory telemetry, heap break movement via sbrk(), malloc brk/mmap thresholds, and demand paging behavior were successfully analyzed.

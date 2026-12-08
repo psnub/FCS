@@ -1,0 +1,22 @@
+Practical 1
+===========
+Title: Installation: Configuration & Customization of Linux; Introduction to GCC compiler: Basics of GCC, Compilation of program, Execution of program; Time stamping, Automating the execution using Makefile
+
+Student Name: Pradyun Singh
+Roll No: 2610990863
+Subject: Fundamentals of Computer Science (26CSE0107)
+
+Aim / Objective:
+- Install, configure, and customize an Ubuntu Linux virtual machine in Oracle VM VirtualBox.
+- Understand the GNU Compiler Collection (GCC) toolchain and execute the four compilation stages (Preprocessing, Compilation, Assembly, and Linking).
+- Inspect and modify Linux file inode timestamps (atime, mtime, ctime) using stat, ls, and touch.
+- Automate multi-file C program compilation and cleanup using a Makefile.
+
+Files Included:
+- Practical_1.sh : Shell commands for GCC installation, 4-stage compilation, timestamping, and make execution.
+- hello.c        : Basic C Hello World program.
+- main.c, add.c, sub.c, mul.c, calc.h : Modular multi-file C calculator project.
+- Makefile       : Build automation rules and clean target.
+
+Result:
+Ubuntu Linux was successfully installed and configured in VirtualBox, C programs were compiled across all four GCC stages, file timestamps were inspected and modified, and multi-file compilation was automated using Makefile.
