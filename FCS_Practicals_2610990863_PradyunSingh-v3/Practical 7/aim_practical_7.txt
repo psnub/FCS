@@ -1,0 +1,2 @@
+Experiment No. 7
+Aim: To understand version control basics and perform fundamental Git operations including repository initialization, staging, committing, viewing diffs, and inspecting commit history.

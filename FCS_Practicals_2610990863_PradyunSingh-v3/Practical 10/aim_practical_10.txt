@@ -1,0 +1,2 @@
+Experiment No. 10
+Aim: To understand cloud computing service models (IaaS, PaaS, SaaS) and deployment models (Public, Private, Hybrid, Community) through hands-on activities using Google Compute Engine, Google App Engine, and Google Docs.

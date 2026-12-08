@@ -1,0 +1,2 @@
+Experiment No. 12
+Aim: To understand the concept of virtualization by creating, configuring, and using an Ubuntu Linux virtual machine ('Ubuntu-Lab') in Oracle VM VirtualBox.

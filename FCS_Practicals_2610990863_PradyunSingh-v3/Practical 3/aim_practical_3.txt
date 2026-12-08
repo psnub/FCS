@@ -1,0 +1,2 @@
+Experiment No. 3
+Aim: To execute directory-oriented Linux commands (cd, pwd, mkdir, rmdir) and their options for navigation, permission setup, symbolic link path resolution, and safe directory removal.

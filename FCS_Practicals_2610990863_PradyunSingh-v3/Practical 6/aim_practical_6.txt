@@ -1,0 +1,2 @@
+Experiment No. 6
+Aim: To implement Linux memory management commands (free, vmstat) and allocation system calls (malloc, sbrk, mmap) to analyze virtual and physical memory usage.

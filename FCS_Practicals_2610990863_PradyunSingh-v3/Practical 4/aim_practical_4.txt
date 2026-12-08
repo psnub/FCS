@@ -1,0 +1,2 @@
+Experiment No. 4
+Aim: To execute basic user status, privilege, system telemetry, help, and terminal control commands (su, sudo, man, help, history, who, whoami, id, uname, uptime, free, tty, cal, date, hostname, reboot, clear).

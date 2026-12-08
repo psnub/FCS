@@ -1,0 +1,2 @@
+Experiment No. 11
+Aim: To create and configure a cloud-based Ubuntu Linux virtual machine ('cloud-lab-vm') in Google Cloud Compute Engine and perform basic Linux file, user, memory, disk, and kernel operations via SSH.

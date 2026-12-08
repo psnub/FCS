@@ -1,0 +1,2 @@
+Experiment No. 5
+Aim: To write C programs to create and manage processes using fork(), exec(), and wait() system calls and study parent-child relationships in Linux.
